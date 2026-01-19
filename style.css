@@ -1,0 +1,133 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+body {
+  overflow: hidden;
+}
+
+/* SCREEN */
+.screen {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+/* DESERT BACKGROUND */
+.desert {
+  background: linear-gradient(#87ceeb, #f6d365);
+}
+
+/* PARALLAX LAYERS */
+.layer {
+  position: absolute;
+  width: 120%;
+  height: 100%;
+  left: -10%;
+  top: 0;
+}
+
+/* SKY */
+.sky {
+  background: linear-gradient(#87ceeb, #fdf6b2);
+  z-index: 1;
+}
+
+/* CLOUDS */
+.clouds {
+  background: url('https://svgshare.com/i/13cU.svg') repeat-x;
+  background-size: contain;
+  opacity: 0.5;
+  animation: cloudsMove 60s linear infinite;
+  z-index: 2;
+}
+
+/* DUNES */
+.dunes {
+  background: url('https://svgshare.com/i/13cV.svg') repeat-x;
+  background-size: cover;
+  bottom: 0;
+  animation: dunesMove 80s linear infinite;
+  z-index: 3;
+}
+
+@keyframes cloudsMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(-30%); }
+}
+
+@keyframes dunesMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(20%); }
+}
+
+/* LEVEL CARD */
+.level-card {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff6dc;
+  border-radius: 20px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+  animation: floatCard 3s ease-in-out infinite;
+}
+
+.level-card h3 {
+  color: #d38b00;
+  margin-bottom: 10px;
+}
+
+.level-card h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.level-card p {
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* START BUTTON */
+#start-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ffb703;
+  color: #222;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#start-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(255,183,3,0.6);
+}
+
+@keyframes floatCard {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateY(-10px); }
+}
+
+/* START CLICK EFFECT */
+.start-zoom {
+  animation: zoomIn 0.8s ease forwards;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(1.2); opacity: 0; }
+}
