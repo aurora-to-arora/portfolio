@@ -20,13 +20,69 @@
 
     <!-- Mario-style Level Card -->
     <div class="level-card">
-      <h3>🌵 WORLD 1</h3>
+      <h3> WORLD 1</h3>
       <h1>Desert of Beginnings</h1>
       <p>Difficulty: ★☆☆</p>
       <button id="start-btn">START</button>
     </div>
     
   </section>
+
+  <!-- VEHICLE SELECTION -->
+<section id="vehicle-screen" class="screen">
+
+  <h1 class="vehicle-title">Choose Your Ride</h1>
+
+  <div class="vehicles">
+
+    <div class="vehicle" data-vehicle="car">
+      <div class="icon">🚗</div>
+      <h3>Car</h3>
+      <p>Stable • Reliable • Builder</p>
+    </div>
+
+    <div class="vehicle" data-vehicle="scooter">
+      <div class="icon">🛵</div>
+      <h3>Scooter</h3>
+      <p>Agile • Fast Learner • Adaptable</p>
+    </div>
+
+    <div class="vehicle" data-vehicle="bike">
+      <div class="icon">🏍️</div>
+      <h3>Bike</h3>
+      <p>Focused • Bold • High Speed</p>
+    </div>
+
+  </div>
+  <div class="road-vehicle" id="road-vehicle"></div>
+  <button id="begin-btn" class="begin-btn">
+  Begin Journey →
+    </button>
+  <div class="road"></div>
+
+
+</section>
+
+<section>
+    <div id="city-screen" class="screen">
+  <div class="city-bg"></div>
+
+  <div id="city-vehicle" class="city-vehicle"></div>
+
+  <h1 id="city-text" class="city-text">
+    Welcome to Aakansha's City
+  </h1>
+  <div class="city-road"></div>
+</div>
+<div class="people">
+  <span class="person">🚶</span>
+  <span class="person">🏃</span>
+  <span class="person">🚶‍♀️</span>
+</div>
+
+</section>
+
+
 
   <script src="script.js"></script>
 </body>
